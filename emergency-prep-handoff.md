@@ -1,6 +1,6 @@
 # Emergency Preparedness Project: Handoff
 
-**Last updated:** 2026-12-15 (Milestone 2: House tasks done, warm area chosen, water plan bought, heating plan set)
+**Last updated:** 2026-12-28 (Milestone 3: heater bought and tested, cylinder fuel plan, food shopping list built, water jugs waiting to be filled)
 
 Paste this file into a new Claude chat to pick up where we left off.
 
@@ -13,68 +13,74 @@ I'm working with you on a household emergency preparedness project. The goal is 
 ## Household
 
 - **Location:** Minnesota (America/Chicago time zone). Winter cold is a major factor.
-- **People:** 2 adults, me (Arthur) and my wife (SMG). No medical devices and no mobility limits. No food allergies. I'm not picky; my wife is more so. I don't usually eat canned food, but it's fine in an emergency.
+- **People:** 2 adults, me (Arthur) and my wife Susan (SMG). No medical devices and no mobility limits. No food allergies. Susan has no feminine or special hygiene needs.
 - **Dogs:** 3 dogs (60, 45, and 20 lb). Food is a blend of ProPlan and homemade; in an emergency, kibble plus canned is fine. One dog takes 1 carprofen a day plus joint chews.
-- **Home:** a two-story house with a basement, a gas furnace (needs electricity to run), a gas stove, a gas water heater, and city water. No fireplace, wood stove, or generator.
-- **Cars:** two.
-- **Storage:** two closets in our daughter GiGi's old bedroom upstairs ("G closet"), now cleared out. Camp gear has been reviewed and moved there.
-- **Budget approach:** build up over a few months, not all at once. My wife was surprised by the cost of the water order, so pace remaining purchases.
-- **We can "rough it" if needed.**
+- **Home:** a two-story house with a basement, a gas furnace (needs electricity to run), a gas stove, a gas water heater, and city water. No fireplace, wood stove, or generator. An enclosed, drafty porch with a window into the house that is currently stuck shut.
+- **Cars:** two. Winter car kits are stocked.
+- **Storage:** two closets in our daughter GiGi's old bedroom upstairs ("G closet"). Camp gear is stored there.
+- **RV:** in storage until May 2027; it has an extra battery lantern to bring into the house then.
+- **Budget approach:** build up over a few months, not all at once. Susan watches the spending, so prefer good-value options.
 
-## Extended family (decided)
+## Extended family and contacts
 
 - Daughter **GiGi**, her husband **James**, and their 2 cats live about 10 miles away (on Myrtle).
 - **Decided:** in an extreme situation they will come and stay with us. Plan for **4 adults, 3 dogs, and 2 cats**. They should bring their own meds, glasses, sleeping bags, and cat food, litter, and carriers.
+- **Out-of-area contact:** Susan's brother, Bill Schalow, Fargo, ND, 701-261-6782. Still to do: tell Bill he's the contact, and give his number to GiGi and James.
 
 ## Key decisions and reasoning
 
 - **Duration:** plan in layers: 3 days first, then 7 (the real baseline), then 14 for water and food.
-- **The biggest risk is losing heat.** The furnace won't run without power.
-- **Warm area:** the **dining room and living room** downstairs, each about 12 × 13 ft (about 310 sq ft total). The living room has pocket doors; the dining room connects to the downstairs bathroom (a piece of furniture blocks that door now and can be moved). Fallback: close the pocket doors and heat only the dining room. Plenty of clear plastic and tape on hand to close off doorways and windows.
-- **Heater plan:** a **Mr. Heater Big Buddy** (rated about 450 sq ft; 4,000 / 9,000 / 18,000 BTU), run from **20-lb propane tanks** (we own none yet) with the Mr. Heater hose and the in-line fuel filter its manual calls for. Keep tanks outside; when running, bring the hose in through a door or window cracked open, following the heater manual. Each tank runs about 2 days on medium or 4 on low. Target: 2 tanks in Stage 1, 4–6 total for 14 days. Aim for 55–60°F. The small green 1-lb cylinders are for the camp stove and short heater runs.
-- **Carbon monoxide:** the kitchen and upstairs CO alarms plug into the wall with no battery, so they won't work in an outage. Have 1 battery CO alarm; buying 1 more locally. One goes in each warm-area room. Required before running the heater.
-- **Gas stove:** the manual confirms the cooktop can be lit with a match in a power failure (light the match at the burner cap first, then slowly turn the knob to LITE). The oven will not work. Never use the stove or oven to heat the house. The camp stove (green 1-lb cylinders) is the backup.
-- **Food:** about 2,500 calories per person per day in cold weather. Favor shelf-stable foods we actually eat, and rotate them into normal meals.
+- **Warm area:** the **dining room and living room** downstairs, each about 12 × 13 ft (about 310 sq ft total). The living room has pocket doors; the dining room connects to the downstairs bathroom (move the furniture blocking that door). Fallback: close the pocket doors and heat only the dining room. Clear plastic and tape on hand for doorways and windows.
+- **Heater (have, tested):** **Mr. Heater Big Buddy Pro**, indoor/outdoor rated with low-oxygen and tip-over shutoffs. Settings 4,000 / 9,000 / 18,000 BTU; High needs both cylinders installed. The ignition uses 1 AAA (watch which way it goes in); the fan uses 4 D (the heater works without the fan). The test run went well; it heats quickly. Aim for 55–60°F. Crack a window; keep it away from bedding and pets.
+- **Heater fuel:** the **green 1-lb propane cylinders are the main fuel** (made for indoor use; the heater holds 2). Roughly 4–5 per 24 hours on low, about 10 on medium; a realistic mix is 6–8 a day. Target 20 for 3 days (have 17 full + 1 partial), building to about 50 for 7. The same cylinders run the camp stove. Store spares in the garage.
+- **20-lb tanks (decide later):** the house windows are 10+ ft above the ground, so a tank can't sit outside a window. The only option is the enclosed porch, a gray area: porch windows/door open, hose sealed at the house window, soap-test the fittings each time, close the tank valve when off, no flames on the porch. Never inside the house (fire codes forbid it; leaks pool at floor level near the heater flame). Needs the stuck porch window freed first. Mr. Heater hose (10–12 ft max, never join hoses) plus the in-line fuel filter.
+- **Carbon monoxide:** have 2 battery CO alarms, one in each warm-area room (the kitchen and upstairs alarms are plug-in only). Optional later: a combination CO + explosive gas alarm.
+- **Gas stove:** the cooktop can be lit with a match in a power failure (match at the burner cap first, then slowly turn the knob to LITE). The oven will not work. Never use the stove or oven to heat the house.
+- **Lighting:** the Coleman liquid-fuel lantern is outdoors or garage-with-door-open only. Indoors: battery LED lanterns (still needed; considering a Lichamp 4-pack on 3 AA each, about $39, if it has a low setting and decent reviews), 3 flashlights, and candle lanterns as a careful backup (9 candles on hand).
+- **Batteries:** store brand (Menards) alkalines are fine; check expiration dates and keep spares out of devices. Lithium AAs are worth it only for the car kits (cold). Have 20 AA, 16 AAA, 4 D (in the fan) + 4 spare D.
+- **Phone power:** have a Pocket Juice 5,000 mAh (about 1 phone charge; test that it still holds a charge). Need one larger 10,000–20,000 mAh bank (e.g., Anker). Use Low Power Mode, keep one phone on at a time, and charge in the cars only while running outdoors.
 - **Water:** about 7 gallons a day for 4 adults, 3 dogs, and 2 cats (about 4 a day for just the two of us and the dogs). That's about 22 gallons for 3 days, 50 for 7, and 100 for 14.
-  - **Jugs:** 8 stackable 6.6-gallon jugs (about 53 gallons) are stored in the upstairs G closet. That's about 7 days for everyone, or about 13 days for just the two of us. Each full jug weighs about 57 lb, so fill them upstairs: unscrew the Delta bathroom-sink aerator, use a faucet-to-garden-hose adapter (take the aerator to Menards to match threads), and run the hose to the jug on the floor. In an emergency, carry smaller containers downstairs rather than full jugs.
-  - **Bathtub liner** (100 gallons, downstairs tub): fill only when trouble is forecast. Mainly for flushing toilets and washing; it's food-grade, so it also extends drinking water. Jugs plus liner reach 14 days for all four of us.
-  - **Treating water:** Katadyn BeFree Gravity 6L filter (0.1-micron hollow fiber; removes bacteria and protozoa; rated 1,000 L). Never let it freeze once wet; keep it in the warm area at night. Then **Clorox Disinfecting Bleach 7.5%: 7 drops per gallon**, wait 30 minutes, and check for a faint chlorine smell (if none, repeat and wait 15 more minutes). Bought Dec 14, 2026; replace yearly. Filter cloudy water first. The Brita pitcher does not make water safe.
+  - **Jugs:** 8 stackable 6.6-gallon jugs (about 53 gallons) are on hand in the upstairs G closet, **not yet filled**. That's about 7 days for everyone, or about 13 days for just the two of us. Each full jug weighs about 57 lb, so fill them in place from the upstairs bathroom sink (a Delta faucet with threads on the outside of the spout): the Camco TastePURE 10-ft drinking-water hose is on hand; a **3/4"-27 female** faucet-to-hose adapter is on order from Home Depot (about Dec 29) after a 13/16" adapter proved too big. Label each jug with its fill date and refill every 6 months. In an emergency, carry smaller containers downstairs rather than full jugs.
+  - **Bathtub liner** (100 gallons, downstairs tub), ordered; deciding whether to keep it depending on the return shipping cost. Fill only when trouble is forecast; mainly for flushing and washing. Without it, filling the plain tub works for flushing (not drinking).
+  - **Treating water:** Katadyn BeFree Gravity 6L filter (ordered; 0.1-micron hollow fiber; removes bacteria and protozoa; rated 1,000 L). Never let it freeze once wet. Then **Clorox Disinfecting Bleach 7.5%: 7 drops per gallon**, wait 30 minutes, and check for a faint chlorine smell (if none, repeat and wait 15 more minutes). Bought Dec 14, 2026; replace yearly. Medicine droppers ordered (one labeled "bleach only"). The Brita pitcher does not make water safe. Until the jugs are filled, the water heater's 30–50 gallons is the backup.
 - **Draining the water lines** (long winter outage, as a last resort): drip faucets first; save water; shut the indoor main (quarter-turn valve); open faucets top to bottom; the lowest drain is the **basement laundry sink**; gas water heater to OFF or PILOT; flush and empty toilets and add RV antifreeze; RV antifreeze in the drain traps; restore slowly and refill the water heater before relighting it.
 - **Gas:** the main shutoff is outside before the meter. Don't test it; only shut it off if you smell gas, after getting everyone out. Interior shutoffs are at the furnace and the water heater (probably one behind the stove too). Use an adjustable wrench from the toolbox.
-- **Cash:** $500 in small bills is stashed (20 × $1, 10 × $5, 13 × $10, 15 × $20), plus a coin jar of at least $50 in change.
-- **Candles:** discouraged (fire risk with dogs). Use battery LED lanterns indoors. The Coleman liquid-fuel lantern is for outdoors or the garage only.
-- **Power station / generator / electric blankets:** deferred until an HVAC tech says whether the furnace can be run from a power station or generator through an electrician-installed plug or transfer switch.
-- **Meds:** my wife will ask her prescriber about an emergency supply or 90-day fills (she may need nudging). Ask the vet for 90 days of carprofen.
+- **Fire extinguishers:** two new 2.5-lb, 1-A:10-B:C; one by the kitchen and warm area, one upstairs or near the furnace.
+- **Cash:** $500 in small bills is stashed, plus a coin jar of at least $50.
+- **Documents:** originals stay in the fireproof box, sealed in zip-top bags (most fire boxes aren't waterproof); a set of copies goes in a grab-and-go waterproof pouch.
+- **Meds:** Susan's medication and supplement list is done. **Susan owns both prescription requests**: her own emergency supply or 90-day fills, and 90 days of carprofen from the vet.
+- **Power station / generator / electric blankets:** deferred until an HVAC tech says whether the furnace can be run from a power station or generator.
 
-## Purchases so far
+## Food
 
-- **Have:** $500 cash; bleach; funnel (water only); 2 new fire extinguishers (2.5 lb, 1-A:10-B:C; one by the kitchen and warm area, one upstairs or near the furnace); 1 gallon RV antifreeze; 1 battery CO alarm; camp gear (sleeping bags, flashlights, tarp, camp stove, Coleman fuel); toolbox; first aid kit; contractor bags, wipes, paper plates, duct tape and zip ties, dog extras, whistles.
-- **Ordered (update when they arrive):** 8 × 6.6-gallon stackable water jugs; bathtub water liner; Katadyn BeFree Gravity 6L filter; medicine droppers (check whether they were in the order); Camco TastePURE 10-ft drinking-water hose; FosPower A1 hand-crank/solar NOAA radio (it receives weather broadcasts but has no automatic alert).
-- **To buy locally:** 1 more battery CO alarm; a faucet-to-hose adapter for the Delta sink.
+- About 2,500 calories per person per day in cold weather, sized for 4 people.
+- Susan marked the Food tab (her answers only; I'm more flexible). Tuna in **cans**, not pouches (the dogs like the juice). Shelf-stable **boxed** milk, not powdered. I added an "Arthur?" column for items Susan said no to but I'd eat: black beans, instant mashed potatoes, dried fruit, honey (yes); canned chili and canned vegetables (maybe).
+- The **Food Shopping tab** lists 25 items by meal with package sizes and quantities for 3 and 7 days (14 days = double the 7-day amounts); the 7-day column comes to about 70,000 calories. Single-serve 8-oz milk boxes avoid waste. Buy the 3-day column first and rotate it into normal meals. Nothing on it has been bought yet.
 
 ## The tracker (Claude Sheet)
 
 **Emergency Preparedness Tracker:** https://claude.ai/code/artifact/82e5c7f8-fdda-4069-a55d-6c78d16b31ec
 
-- **Supplies tab** (about 54 items): Item, Stage (1 · 3 days / 2 · 7 days / 3 · 14 days / Decide later), Category, Qty for us, Status (Need / Check / Ordered / Have / Decide), Notes, Extra for GiGi & James (coming).
-- **Food tab** (30 proposed foods): Food, Category, Cooking needed?, Keep? (Yes / Maybe / No, still waiting on my wife), Notes.
-- **To-Do tab** (27 tasks): Task, Area, When, Done checkbox, Notes. Done so far: stove test, water shutoff, drain-the-lines steps, gas shutoff, warm room, CO and smoke alarms, fire extinguisher check, closets cleared, camp gear reviewed, cash stashed, the GiGi & James decision.
-- I back up the Sheet by downloading an .xlsx copy to a private GitHub repo.
+- **Supplies tab** (57 items): Item, Stage (1 · 3 days / 2 · 7 days / 3 · 14 days / Decide later), Category, Qty for us, Status (Need / Check / Ordered / Have / Decide), Notes, Extra for GiGi & James (coming).
+- **Food tab** (31 foods): Food, Category, Cooking needed?, Keep? (Susan), Notes, Arthur?.
+- **Food Shopping tab** (25 items): Item, Meal, Package, 3 days, 7 days, Status, Notes.
+- **To-Do tab** (30 tasks): Task, Area, When, Done checkbox, Notes.
+- I back up the Sheet by downloading an .xlsx copy to a private GitHub repo, along with this file.
 
 ## Next steps
 
-1. **Update the tracker as orders arrive**, and set up and test each item: fill and date the jugs, unfold the bathtub liner once, charge the radio and write the NOAA and local AM station frequencies on it.
-2. **Heating purchases** (the biggest remaining cost): the Big Buddy, 2 × 20-lb tanks (ask about tank exchange versus buying new), the hose and fuel filter, and the second CO alarm.
-3. **Food sizing:** once my wife has marked the Food tab, size quantities for 4 people at 3, 7, and 14 days.
-4. **Remaining Stage 1 items:** battery LED lanterns, batteries, phone power banks, dog food stock, meds, and carprofen.
-5. **Family plan** (next document): meeting places, communication when phones and internet are down, an out-of-area contact, how and when GiGi & James get here, and what to do in each scenario (power out, water out, internet out).
-6. **Print-out list / emergency binder:** the drain-the-lines steps, stove-lighting method, shutoff locations, bleach dosing, medication lists, phone numbers, and maps. Store copies in waterproof pouches; originals stay in the fireproof box in zip-top bags.
-7. **Small open items:** tag the water shutoff and show SMG; check whether the gas water heater has a standing pilot; label the breaker panel; ask an HVAC tech about running the furnace from a power station.
+1. **Fill and date the water jugs** once the 3/4"-27 adapter arrives (around Dec 29). Then mark the water rows Have.
+2. **Buy the 3-day food column** from the Food Shopping tab.
+3. **Remaining Stage 1 items:** 3 more green cylinders (to 20); LED lanterns; one larger power bank; Susan's two prescription requests.
+4. **When orders arrive:** filter, medicine droppers, bathtub liner (keep or return). Set up and test each.
+5. **Family plan** (next document): meeting places, communication when phones and internet are down, Bill as the out-of-area contact, how and when GiGi & James get here, and what to do in each scenario (power out, water out, internet out).
+6. **Print-out list / emergency binder:** the drain-the-lines steps, stove-lighting method, shutoff locations, bleach dosing, heater instructions, medication lists, key phone numbers (including Bill), and maps.
+7. **Small open items:** tag the water shutoff and show Susan; check whether the gas water heater has a standing pilot; label the breaker panel; ask an HVAC tech about running the furnace from a power station; set a 6-month reminder to rotate water and check expiration dates; free the stuck porch window (later).
 8. **Update this handoff file** after each milestone.
 
 ## Working preferences
 
 - I like organized, prioritized lists and staged plans. Ask me clarifying questions when needed.
-- I prefer Amazon for convenience, but check listings against must-have features before I buy.
+- I prefer Amazon or local Menards for convenience and value; check listings against must-have features before I buy.
 - I check boxes in the tracker myself; tell me what you changed when you update it.
-- I use two laptops. Keep this file in a private location (it will hold medication and household details).
+- I use two laptops. Keep this file in a private location (it holds medication and household details).
